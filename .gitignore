@@ -8,3 +8,11 @@ utils/*
 flux.js
 flux-build.js
 flux-build.min.js
+
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
