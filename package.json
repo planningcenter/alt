@@ -1,6 +1,6 @@
 {
   "name": "alt",
-  "version": "0.16.13",
+  "version": "0.16.14",
   "description": "A flux implementation",
   "main": "lib",
   "jsnext:main": "src",
@@ -42,7 +42,7 @@
     "Jonathan Lehman <jonathan.lehman91@gmail.com>"
   ],
   "license": "MIT",
-  "packageManager": "yarn@4.15.0",
+  "packageManager": "yarn@4.14.1",
   "scripts": {
     "build": "npm run clean && npm run transpile && npm run build-alt-browser && npm run build-alt-browser-with-addons",
     "build-alt": "babel src/alt --out-dir lib",
